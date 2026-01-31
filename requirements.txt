@@ -1,0 +1,6 @@
+# Optional dependencies
+# `python-nmap` enables optional nmap-based scans (requires the `nmap` binary).
+python-nmap>=0.6.4
+requests>=2.0.0
+reportlab>=3.0
+

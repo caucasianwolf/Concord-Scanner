@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Launcher to run Concord Scanner GUI from working folder without installing
+ROOT="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$ROOT" python3 "$ROOT/run_app.py" "$@"

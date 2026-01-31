@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+rm -f /usr/local/bin/concord-scanner /usr/local/bin/concord-scanner-gui || true
+exit 0

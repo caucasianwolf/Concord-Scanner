@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CONCORD SCANNER
+Comment=Defensive network scanner (discover hosts, scan common ports, explain risks)
+Exec=env bash -lc 'cd "/home/aveltauri/Desktop/Concord Scanner" && PYTHONPATH=. python3 run_app.py'
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;Network;
+StartupNotify=true

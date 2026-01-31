@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+PYTHONPATH=/opt/concord-scanner python3 /opt/concord-scanner/run_app.py "concord-scanner /opt/concord-scanner"

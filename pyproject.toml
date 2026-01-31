@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concord-scanner"
+version = "0.1.0"
+description = "Defensive network scanner"
+authors = [ { name = "Concord" } ]
+dependencies = [ ]
+
+[project.scripts]
+concord-scanner = "scanner.cli:main"
+concord-scanner-gui = "scanner.gui:run"

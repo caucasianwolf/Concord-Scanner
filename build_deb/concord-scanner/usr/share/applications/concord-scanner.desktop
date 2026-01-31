@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CONCORD SCANNER
+Comment=Defensive network scanner (discover hosts, scan common ports, explain risks)
+Exec=/usr/local/bin/concord-scanner-gui
+Icon=concord-scanner
+Terminal=false
+Categories=Utility;Network;
+StartupNotify=true

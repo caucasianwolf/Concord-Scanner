@@ -1,0 +1,29 @@
+[
+  {
+    "host": "172.20.10.2",
+    "issues": [],
+    "mac": null
+  },
+  {
+    "host": "172.20.10.1",
+    "issues": [
+      {
+        "port": 21,
+        "service": "FTP (21)",
+        "risk": "Cleartext credentials possible; use SFTP/secure alternatives.",
+        "severity": "medium",
+        "remediation": "Disable plain FTP; use SFTP or FTPS; limit access.",
+        "banner": "ftp"
+      },
+      {
+        "port": 53,
+        "service": "DNS (53)",
+        "risk": "Open DNS may enable spoofing or recursion abuse; restrict recursion and use rate limits.",
+        "severity": "medium",
+        "remediation": "Disable open recursion, apply ACLs and rate limiting.",
+        "banner": "domain"
+      }
+    ],
+    "mac": "ee:28:d3:00:fa:64"
+  }
+]

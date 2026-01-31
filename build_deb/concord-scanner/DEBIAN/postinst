@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+chmod +x /usr/local/bin/concord-scanner
+chmod +x /usr/local/bin/concord-scanner-gui
+if command -v gtk-update-icon-cache >/dev/null 2>&1; then
+  gtk-update-icon-cache -f /usr/share/icons/hicolor >/dev/null || true
+fi
+exit 0
